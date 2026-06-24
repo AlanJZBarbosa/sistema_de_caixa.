@@ -27,5 +27,10 @@ public class Main {
             System.out.println("Faltam poucos reais para você ganhar um brinde!");
         }
 
+        System.out.println("Preparando seu pedido: ");
+        for (int i = 1; i <= quantidadeVendido; i++) {
+            System.out.println("Quantidade pronta: " + i);
+        }
+
     }
 }
