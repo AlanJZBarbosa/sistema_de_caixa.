@@ -3,34 +3,21 @@ public class Main {
 
     public static void main(String[] args) {
 
-        String nomeDoProduto = "Hamburgão";
-        int quantidadeVendido = 14;
-        double precoUnitario = 8.50;
-        double valorTotal = precoUnitario * quantidadeVendido;
-        boolean pagamentoRealizado = true;
+        String[] cardapio = {"Pão Frances", "Pão de Queijo", "Hamburgâo", "Café", "Café com leite"};
 
+        double[] precos = { 2.0,  1.50, 5.0, 2.0, 8.0};
 
-        System.out.println("Produto comprado: " + nomeDoProduto);
+        System.out.println("--- Lista de Produtos ---");
 
-        System.out.println("Quantidade comprada: " + quantidadeVendido);
-
-        System.out.println("Valor do produto: " + precoUnitario);
-
-        System.out.println("Valor total da compra: " + valorTotal);
-
-        System.out.println("Pagamento confirmado/negado: " + pagamentoRealizado);
-
-        if (valorTotal >= 20.00) {
-
-            System.out.println("Brinde surpresa adicionado ao pedido!");
-        } else {
-            System.out.println("Faltam poucos reais para você ganhar um brinde!");
+        for (int i = 0; i< cardapio.length; i++){
+            System.out.println("Posição " + i + ": " + cardapio[i] + " | " + "R$ " + precos[i]);
         }
 
-        System.out.println("Preparando seu pedido: ");
-        for (int i = 1; i <= quantidadeVendido; i++) {
-            System.out.println("Quantidade pronta: " + i);
-        }
+       // double maiorPreco = 0.0;
+
+      //  String produtoMaisCaro = "";
+
+        //for (int preco;
 
     }
 }
